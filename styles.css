@@ -10,3 +10,12 @@
 @media(max-width:800px){.site-header{gap:12px;padding:14px 4%}.site-header nav{order:3;flex:1 1 100%;width:100%;display:flex;flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;padding:4px 0 10px;scrollbar-width:thin}.site-header nav a{flex:0 0 auto;font-size:13px;padding:9px 12px}.site-header .brand{margin-inline-end:auto}}
 
 .career-panel { margin-top: 22px; scroll-margin-top: 120px; }
+
+.bf-chat-choices { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 10px; border-top: 1px solid #e2e8f2; }
+.bf-chat-choices button { padding: 5px 9px; border: 1px solid #cbd7fa; border-radius: 12px; background: #f3f6ff; color: #243f86; cursor: pointer; font: inherit; font-size: 0.8rem; }
+.bf-chat-choices button:hover, .bf-chat-choices button:focus-visible { background: #e1eaff; }
+.bf-chat-messages .bot a { display: block; margin-top: 6px; font-weight: 700; }
+.bf-chat { max-height: calc(100dvh - 92px); }
+.bf-chat:not([hidden]) { display: flex; flex-direction: column; }
+.bf-chat-messages { min-height: 64px; overflow-y: auto; }
+.bf-chat-head, .bf-chat-choices, #bf-chat-form { flex-shrink: 0; }
