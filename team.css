@@ -1,0 +1,21 @@
+.team { max-width: 1080px; margin: auto; padding: clamp(24px, 5vw, 64px) 5% 72px; }
+.team-intro { margin-bottom: 2rem; }
+.team-intro h1 { font-size: clamp(2.25rem, 5vw, 3.75rem); margin: 0; }
+.team-intro p, .team-note, #desk-intro { color: #4e5d78; line-height: 1.7; }
+.team-layout { display: grid; grid-template-columns: minmax(210px, 1fr) minmax(0, 2fr); gap: 1.25rem; }
+.team-roster, .team-desk { background: white; border: 1px solid #dce4f3; border-radius: 22px; padding: clamp(16px, 3vw, 28px); }
+.team-roster h2, .team-desk h2, .team-answer h3 { margin-top: 0; }
+#team-members { display: grid; gap: 0.55rem; }
+.team button { font: inherit; color: #203050; background: #f6f8fe; border: 1px solid #dce4f3; border-radius: 12px; padding: 0.65rem 0.85rem; cursor: pointer; text-align: start; }
+.team button[aria-pressed="true"] { background: #e8ebff; border-color: #4c54bc; }
+.team button:focus-visible, .team a:focus-visible { outline: 3px solid #4c54bc; outline-offset: 3px; }
+.team button strong, .team button small { display: block; }
+.team button small { margin-top: 0.2rem; }
+.team-questions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.team-answer { margin-top: 1.25rem; background: #eef3ff; border-radius: 14px; padding: 1rem; line-height: 1.7; }
+.team-answer a:not([hidden]) { display: inline-block; }
+.team [hidden] { display: none; }
+@media (max-width: 720px) {
+  .team-layout { grid-template-columns: 1fr; }
+  #team-members { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
