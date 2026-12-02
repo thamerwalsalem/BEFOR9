@@ -8,3 +8,5 @@
 .site-header nav a{display:inline-flex;align-items:center;min-height:38px;padding:8px 10px;border-radius:9px;background:#f2f5fc;white-space:nowrap}
 .site-header nav a:hover,.site-header nav a:focus-visible{background:#e4eaff;color:#263c9b}
 @media(max-width:800px){.site-header{gap:12px;padding:14px 4%}.site-header nav{order:3;flex:1 1 100%;width:100%;display:flex;flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;padding:4px 0 10px;scrollbar-width:thin}.site-header nav a{flex:0 0 auto;font-size:13px;padding:9px 12px}.site-header .brand{margin-inline-end:auto}}
+
+.career-panel { margin-top: 22px; scroll-margin-top: 120px; }

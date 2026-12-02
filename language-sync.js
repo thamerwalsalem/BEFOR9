@@ -9,6 +9,7 @@ function extras(){
  const lang=document.documentElement.lang==='en'?'en':'ar';
  document.querySelectorAll('[data-placeholder-ar][data-placeholder-en]').forEach(el=>{el.placeholder=el.dataset['placeholder'+(lang==='ar'?'Ar':'En')]});
  document.querySelectorAll('[data-title-ar][data-title-en]').forEach(el=>{el.title=el.dataset['title'+(lang==='ar'?'Ar':'En')]});
+ switcher.setAttribute('aria-label',lang==='ar'?'Switch to English':'التبديل إلى العربية');
  const titles={
  'index.html':['BEFOR9 — قبل أول يوم عمل','BEFOR9 — Before Your First Day'],
  'corporate.html':['BEFOR9 | برامج الشركات','BEFOR9 | Business Programs'],
@@ -27,7 +28,12 @@ function extras(){
 }
 if(!switcher)return;
 switcher.addEventListener('click',()=>{save(document.documentElement.lang==='en'?'ar':'en')},true);
-if(get()==='en'&&document.documentElement.lang!=='en'){switcher.click()}
+function syncPreference(){
+ const saved=get();
+ if(saved!==document.documentElement.lang) switcher.click();
+}
+syncPreference();
+window.addEventListener('pageshow',syncPreference);
 extras();
 const observer=new MutationObserver(()=>extras());
 observer.observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
