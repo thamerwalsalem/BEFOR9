@@ -15,3 +15,11 @@
 #lc-form input, #lc-form textarea, #lc-form select { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #b8c4d7; font: inherit; background: white; }
 #lc-form button { font: inherit; font-weight: 700; cursor: pointer; }
 @media(max-width:760px) { .lc-grid { grid-template-columns: 1fr; } }
+
+#goals .lc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#goals .secondary, #packages .secondary { display: inline-block; }
+#packages .lc-card { display: flex; flex-direction: column; align-items: start; border-top: 4px solid #526af0; }
+#packages .lc-card > a { margin-top: auto; }
+.lc-package-format { color: #263e85; font-weight: 700; }
+.lc li { line-height: 1.75; }
+@media (max-width: 760px) { #goals .lc-grid { grid-template-columns: 1fr; } }
