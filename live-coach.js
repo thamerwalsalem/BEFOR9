@@ -29,6 +29,7 @@
     const body = [
       (ar ? "الاسم" : "Name") + ": " + fields.get("name"),
       (ar ? "البريد الإلكتروني" : "Email") + ": " + fields.get("email"),
+      (ar ? "رقم التواصل" : "Contact number") + ": " + fields.get("phone").trim(),
       (ar ? "الباقة" : "Package") + ": " + packageField.selectedOptions[0].textContent
     ];
     const goal = fields.get("goal").trim();
