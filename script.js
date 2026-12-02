@@ -1,1 +1,12 @@
-const catalog=[{id:"first-day",ar:"أول يوم عمل",en:"Your First Day",da:"كيف تستعد وتترك انطباعًا جيدًا من البداية.",de:"Prepare and make a strong first impression."},{id:"professional-email",ar:"الإيميل المهني",en:"Professional Email",da:"اكتب رسائل واضحة ومختصرة بثقة.",de:"Write clear, concise workplace emails."},{id:"interview",ar:"الاستعداد للمقابلات",en:"Interview Readiness",da:"أسئلة شائعة وتمارين للتحضير.",de:"Common questions and preparation exercises."},{id:"first-90-days",ar:"أول 90 يوم في الوظيفة",en:"Your First 90 Days",da:"مسار تطبيقي لبناء عادات مهنية قوية.",de:"Practical training for strong professional habits."},{id:"workplace-skills",ar:"مهارات بيئة العمل",en:"Workplace Skills",da:"اجتماعات، تعاون، وحل مشكلات.",de:"Meetings, collaboration and problem-solving."},{id:"career-launch",ar:"الانطلاقة المهنية",en:"Career Launch",da:"برنامج متكامل لبداية مهنية مدروسة.",de:"A structured program for starting your career."}];let language="ar";const grid=document.getElementById("course-grid");function render(){grid.replaceChildren();catalog.forEach(c=>{const card=document.createElement("article");card.className="course";const title=document.createElement("h3");title.textContent=c[language];const desc=document.createElement("p");desc.textContent=c[language==="ar"?"da":"de"];const coming=document.createElement("span");coming.className="coming";coming.textContent=language==="ar"?"المحتوى قيد الإعداد":"Content coming soon";card.append(title,desc,coming);grid.append(card)})}document.getElementById("language").addEventListener("click",()=>{language=language==="ar"?"en":"ar";document.documentElement.lang=language;document.documentElement.dir=language==="ar"?"rtl":"ltr";document.querySelectorAll("[data-ar][data-en]").forEach(el=>el.textContent=el.dataset[language]);document.getElementById("language").textContent=language==="ar"?"EN":"عربي";render()});render();
+let language = "ar";
+const languageButton = document.getElementById("language");
+
+languageButton.addEventListener("click", () => {
+  language = language === "ar" ? "en" : "ar";
+  document.documentElement.lang = language;
+  document.documentElement.dir = language === "ar" ? "rtl" : "ltr";
+  document.querySelectorAll("[data-ar][data-en]").forEach(element => {
+    element.textContent = element.dataset[language];
+  });
+  languageButton.textContent = language === "ar" ? "EN" : "عربي";
+});
