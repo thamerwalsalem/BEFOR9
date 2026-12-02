@@ -16,7 +16,7 @@ function extras(){
  'toolkit.html':['BEFOR9 | خدمات التطوير المهني','BEFOR9 | Career Services'],
  'cv-linkedin.html':['BEFOR9 | سيرتك ولينكدإن','BEFOR9 | CV & LinkedIn'],
  'professional.html':['BEFOR9 | من خريج إلى محترف','BEFOR9 | Graduate to Professional'],
- 'accounts.html':['BEFOR9 | التسجيل التجريبي','BEFOR9 | Account Preview'],
+ 'accounts.html':['BEFOR9 | نموذج الملف الشخصي','BEFOR9 | Profile Layout'],
  'surveys.html':['BEFOR9 | استبيانات الطلاب','BEFOR9 | Student Surveys'],
  'graduation.html':['BEFOR9 | مساعد مشروع التخرج','BEFOR9 | Graduation Project Planner'],
  'interview.html':['BEFOR9 | محاكي المقابلات','BEFOR9 | Interview Simulator'],
