@@ -19,3 +19,13 @@
 .bf-chat:not([hidden]) { display: flex; flex-direction: column; }
 .bf-chat-messages { min-height: 64px; overflow-y: auto; }
 .bf-chat-head, .bf-chat-choices, #bf-chat-form { flex-shrink: 0; }
+
+/* A visible disclosure replaces the clipped horizontal mobile menu. */
+.bf-mobile-menu{display:none}
+#bf-contact{scroll-margin-top:18px}
+@media(max-width:800px){
+  .site-header .bf-mobile-menu{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border:1px solid #dce3f0;border-radius:10px;background:#fff;color:#17233d;font-weight:700}
+  .site-header .bf-mobile-menu[aria-expanded="false"] + .bf-collapsible-nav{display:none}
+  .site-header nav.bf-collapsible-nav{display:flex;flex-wrap:wrap;overflow:visible;padding-block:6px}
+  .site-header nav.bf-collapsible-nav a{min-height:44px;white-space:normal}
+}
